@@ -2,4 +2,4 @@
 
 Course [Syllabus](https://www.dropbox.com/s/hr86on680yesp3e/syllabus.pdf?dl=0).
 
-Please use the bar on the left to find information on the course.
+Please use the bar on the right to find information on the course.
