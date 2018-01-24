@@ -1,6 +1,6 @@
 # Course Plan
 
-* Introduction ()
+* Introduction ([1/22 Slides](https://www.dropbox.com/s/jbnjzhgdswyscos/Lecture-1.pdf?dl=0))
 * Unix and Python (1/24)
 * Linear Algebra
 * Numpy
