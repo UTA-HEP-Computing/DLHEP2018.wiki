@@ -20,7 +20,7 @@ ssh -NfL 8000:127.0.0.1:8000 <username>@orodruin.uta.edu
 
 You will need to download `plink.exe` to establish the ssh tunnel. `plink` is part of `putty` which is a nice ssh/terminal client for windows and can be downloaded from [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html), if you want everything. 
 
-* Download `putty` or just `plink`, which is all you will need, from [here](https://the.earth.li/~sgtatham/putty/latest/w32/plink.exe}. Depending on your browser and its configuration, it is likely that the file is downloaded into a "Downloads" directory in your windows user account. You are free to copy it else where.
+* Download `putty` or just `plink`, which is all you will need, from [here](https://the.earth.li/~sgtatham/putty/latest/w32/plink.exe). Depending on your browser and its configuration, it is likely that the file is downloaded into a "Downloads" directory in your windows user account. You are free to copy it else where.
 
 * Open command prompt. If you don't know how, just type "command" into the Windows search box on the bottom left of the screen.
 
