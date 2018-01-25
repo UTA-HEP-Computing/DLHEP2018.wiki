@@ -8,7 +8,7 @@ Labs, Homeworks, and Exams for the course will be in the form of Jupyter Noteboo
 
 Open a terminal. If you don't know how to do this on the MacOS, just click on the SpotLight magnifying glass and type "terminal". Once the terminal window opens, you can add it to you dock if you wish.
 
-* Type: (replace <username> with your username)
+* Type: (replace `<username>` with your username)
 ```
 ssh -NfL 8000:127.0.0.1:8000 <username>@orodruin.uta.edu
 ```
@@ -26,9 +26,9 @@ You will need to download `plink.exe` to establish the ssh tunnel. `plink` is pa
 
 * Navigate to where you have `plink.exe`.
 
-* Type: (replace <username> with your username)
+* Type: (replace `<username>` with your username)
 ```
-plink.exe -N -L 8000:127.0.0.1:8000 afarbin@orodruin.uta.edu
+plink.exe -N -L 8000:127.0.0.1:8000 <username>@orodruin.uta.edu
 ```
 and enter you password. If everything works you will not get an error message nor the prompt back.
 
