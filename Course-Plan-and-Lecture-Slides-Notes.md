@@ -4,7 +4,7 @@
 * Unix and Python ([1/24 Slides](https://www.dropbox.com/s/nkvs2bcixfqcmez/Lecture-2.pdf?dl=0)) ([1/28 Slides](https://www.dropbox.com/s/kp9ah5oqt8ck4gf/Lecture-3.pdf?dl=0))([1/24 Notebook](https://github.com/UTA-HEP-Computing/DLHEP2018/blob/master/Lectures/Lecture-3.ipynb))
 * Linear Algebra ([1/29 Slides](https://www.dropbox.com/s/1as1s381xwd801o/Lecture-4.pdf?dl=0))([1/29 Notebook](https://github.com/UTA-HEP-Computing/DLHEP2018/blob/master/Lectures/Lecture-4.ipynb))
 * Numpy ([1/31 Notebook](https://github.com/UTA-HEP-Computing/DLHEP2018/blob/master/Lectures/Lecture-5.ipynb))
-* Probability Theory ([2/7 Notes](https://www.dropbox.com/s/k5qs0ynj0p485bo/Lecture-6.pdf?dl=0)) ([2/12 Notes](https://www.dropbox.com/s/kfnuhnf2wmkxc96/Lecture-7.pdf?dl=0)([2/14 Notes]())
+* Probability Theory ([2/7 Notes](https://www.dropbox.com/s/k5qs0ynj0p485bo/Lecture-6.pdf?dl=0)) ([2/12 Notes](https://www.dropbox.com/s/kfnuhnf2wmkxc96/Lecture-7.pdf?dl=0))([2/14 Notes](https://www.dropbox.com/s/yepn6s3w4m0nytt/Lecture-8.pdf?dl=0)) ([2/7, 2/12, 2/14 Slides](https://www.dropbox.com/s/yepn6s3w4m0nytt/Lecture-8.pdf?dl=0))
 * History of Particles ([2/19](https://www.dropbox.com/s/rqgpm9vzl0yzlei/Lecture-10.pdf?dl=0))
 * Why HEP? ([2/21 Slides](https://www.dropbox.com/s/ycatba9ok17uvdc/Lecture-11.pdf?dl=0)) ([2/26 Slides](https://www.dropbox.com/s/cvzaang4788ysbg/Lecture-12.pdf?dl=0)) 
 * Feb 28- Particle Interactions. Lab 3 (LArTPC Handscan) Intro.
