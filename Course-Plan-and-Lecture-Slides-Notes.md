@@ -11,7 +11,7 @@
 * March 5- Canceled due to power failure.
 * March 7- Lab Day (focus on Lab 3) 
 * March 19- Particle Detection (Lab 2 Due) ([3/19 Notes](https://www.dropbox.com/s/kva8ei5x3vlub9u/Lecture-14-Notes.pdf?dl=0), [3/19 Slides],(https://www.dropbox.com/s/bbaquldo2wjtvpc/Lecture-14-Slides.pdf?dl=0), [3/19 Slides 2](https://www.dropbox.com/s/d77x1hfkr836q61/Lecture-14.pdf?dl=0))
-* March 21- Test Statistics / Performance metrics ([3/21 Notes],(https://www.dropbox.com/s/td701hiq995wow5/Lecture-15-Notes.pdf?dl=0), [3/21 Slides],(https://www.dropbox.com/s/1zsptc1tt71q52e/Lecture-15-Slides.pdf?dl=0), [3/21 Slides 2],(https://www.dropbox.com/s/add6ncmmkt2oi50/Lecture-15.pdf?dl=0))
+* March 21- Test Statistics / Performance metrics ([3/21 Notes](https://www.dropbox.com/s/td701hiq995wow5/Lecture-15-Notes.pdf?dl=0), [3/21 Slides](https://www.dropbox.com/s/1zsptc1tt71q52e/Lecture-15-Slides.pdf?dl=0), [3/21 Slides 2](https://www.dropbox.com/s/add6ncmmkt2oi50/Lecture-15.pdf?dl=0))
 * March 26- Data Modeling. Lab 4 (SUSY with ScikitLearn) Intro. (Lab 3 Due) 
 * March 28- Searching for SUSY or Higgs. HEP Problems and Problem Formulation. Project I Assigned.
 * April 2- HEP Fundamentals. (Lab  4 Due). Exam 1 Assigned.
