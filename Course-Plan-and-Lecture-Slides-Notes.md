@@ -12,12 +12,12 @@
 * March 7- Lab Day (focus on Lab 3) 
 * March 19- Particle Detection (Lab 2 Due) ([3/19 Notes](https://www.dropbox.com/s/kva8ei5x3vlub9u/Lecture-14-Notes.pdf?dl=0), [3/19 Slides](https://www.dropbox.com/s/bbaquldo2wjtvpc/Lecture-14-Slides.pdf?dl=0), [3/19 Slides 2](https://www.dropbox.com/s/d77x1hfkr836q61/Lecture-14.pdf?dl=0))
 * March 21- Test Statistics / Performance metrics ([3/21 Notes](https://www.dropbox.com/s/td701hiq995wow5/Lecture-15-Notes.pdf?dl=0), [3/21 Slides](https://www.dropbox.com/s/1zsptc1tt71q52e/Lecture-15-Slides.pdf?dl=0), [3/21 Slides 2](https://www.dropbox.com/s/add6ncmmkt2oi50/Lecture-15.pdf?dl=0))
-* March 26- Data Modeling. Lab 4 (SUSY with ScikitLearn) Intro. (Lab 3 Due) 
-* March 28- Searching for SUSY or Higgs. HEP Problems and Problem Formulation. Project I Assigned.
-* April 2- HEP Fundamentals. (Lab  4 Due). Exam 1 Assigned.
-* April 4 - Deep Learning
-* April 9 - Deep Learning. Exam 1 Due. Lab 5 (Deep Learning) Intro.
-* April 11- Lab day.
+* March 26- Fill in 
+* March 28- Model Building
+* April 2- Deep Learning ([4/2 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-18.pdf?dl=0))
+* April 4 - Deep Learning Tour + Projects ([4/3 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-19.pdf?dl=0))
+* April 9 - Practicing Deep Learning (Keras) ([4/9 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-20.pdf?dl=0))
+* April 11- Recurrent, Generative, and Adversarial NNs. ([4/11 Slides](https://www.dropbox.com/s/ovqx05mobxv7ii6/Lecture-21.pdf?dl=0))
 * April 16- Project I Due. Project II Assigned. 
 * April 18- Feature Learning.
 * April 23- Recurrent Neural Nets.
