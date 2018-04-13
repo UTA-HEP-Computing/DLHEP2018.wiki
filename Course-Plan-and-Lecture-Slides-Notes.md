@@ -12,7 +12,7 @@
 * March 7- Lab Day (focus on Lab 3) 
 * March 19- Particle Detection (Lab 2 Due) ([3/19 Notes](https://www.dropbox.com/s/kva8ei5x3vlub9u/Lecture-14-Notes.pdf?dl=0), [3/19 Slides](https://www.dropbox.com/s/bbaquldo2wjtvpc/Lecture-14-Slides.pdf?dl=0), [3/19 Slides 2](https://www.dropbox.com/s/d77x1hfkr836q61/Lecture-14.pdf?dl=0))
 * March 21- Test Statistics / Performance metrics ([3/21 Notes](https://www.dropbox.com/s/td701hiq995wow5/Lecture-15-Notes.pdf?dl=0), [3/21 Slides](https://www.dropbox.com/s/1zsptc1tt71q52e/Lecture-15-Slides.pdf?dl=0), [3/21 Slides 2](https://www.dropbox.com/s/add6ncmmkt2oi50/Lecture-15.pdf?dl=0))
-* March 26- Fill in 
+* March 26- HEP Data Analysis / Lab 4 Intro ([3/26 Slides](https://www.dropbox.com/s/yfzgaz9564hxaf5/Lecture-16.pdf?dl=0)) 
 * March 28- Model Building
 * April 2- Deep Learning ([4/2 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-18.pdf?dl=0))
 * April 4 - Deep Learning Tour + Projects ([4/3 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-19.pdf?dl=0))
