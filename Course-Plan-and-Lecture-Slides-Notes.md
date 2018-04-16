@@ -20,11 +20,11 @@
 * April 4 - Deep Learning Tour + Projects ([4/3 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-19.pdf?dl=0))
 * April 9 - Practicing Deep Learning (Keras) ([4/9 Slides](https://www.dropbox.com/s/unaapabh4pgvaxw/Lecture-20.pdf?dl=0))
 * April 11- Recurrent, Generative, and Adversarial NNs. ([4/11 Slides](https://www.dropbox.com/s/ovqx05mobxv7ii6/Lecture-21.pdf?dl=0))
-* April 16- Project I Due. Project II Assigned. 
-* April 18- Feature Learning.
-* April 23- Recurrent Neural Nets.
-April 25- Generative Models. Lab 5 Due. Exam 2 Assigned.
-April 30- Adversarial Techniques
-May 2- Project Deep Dive. Exam 2 Due. 
-May 4 - Project Deep Dive.
-Final: Project II Presentations 
+* April 16-  
+* April 18-  
+* April 23- Project I Due 
+* April 25-  
+* April 30- Exam Due  
+* May 2-  
+* May 4- All Labs (Including 5 Due) 
+* May 7- Final: Project II Presentations 
