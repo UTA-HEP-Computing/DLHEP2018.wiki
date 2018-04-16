@@ -23,8 +23,8 @@
 * April 16-  
 * April 18-  
 * April 23- Project I Due 
-* April 25-  
-* April 30- Exam Due  
+* April 25- Exam Due 
+* April 30- 
 * May 2-  
 * May 4- All Labs (Including 5 Due) 
 * May 7- Final: Project II Presentations 
